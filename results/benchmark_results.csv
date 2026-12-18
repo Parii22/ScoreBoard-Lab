@@ -1,0 +1,13 @@
+algorithm,dataset_size,queries,updates,median_query_ms,median_update_ms,median_total_ms,note
+Sorting,100,50,50,0.0470,0.0016,0.0486,"Includes rankOfScore"
+Heap,100,33,50,0.0340,0.0016,0.0357,"Rank unsupported (kth/topK only)"
+FrequencyArray,100,50,50,0.0022,0.0015,0.0038,"Includes rankOfScore"
+Sorting,1000,50,50,0.7634,0.0015,0.7650,"Includes rankOfScore"
+Heap,1000,38,50,0.4693,0.0014,0.4707,"Rank unsupported (kth/topK only)"
+FrequencyArray,1000,50,50,0.0023,0.0014,0.0046,"Includes rankOfScore"
+Sorting,10000,50,50,11.7104,0.0013,11.7118,"Includes rankOfScore"
+Heap,10000,34,50,5.1709,0.0013,5.1723,"Rank unsupported (kth/topK only)"
+FrequencyArray,10000,50,50,0.0023,0.0013,0.0110,"Includes rankOfScore"
+Sorting,100000,50,50,125.6005,0.0014,125.6019,"Includes rankOfScore"
+Heap,100000,36,50,61.0489,0.0015,61.0505,"Rank unsupported (kth/topK only)"
+FrequencyArray,100000,50,50,0.0026,0.0013,0.0663,"Includes rankOfScore"
